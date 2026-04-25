@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Webpage</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-logo">Varshitha<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#links">Links</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="hero-tag">Welcome to my webpage</p>
+      <h1 class="hero-title">Hello, I'm <br><span class="highlight">Varshitha</span></h1>
+      <p class="hero-sub">A passionate web developer from. Currently learning HTML, CSS &amp; JavaScript through the ApexPlanet internship program.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="showAlert()">Say Hello!</button>
+        <a href="#about" class="btn-outline">Learn More</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="A beautiful landscape" class="hero-img">
+      <div class="img-badge">Task 1 ✓</div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+    <div class="section-label">About Me</div>
+    <h2 class="section-title">Who Am I?</h2>
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="card-icon">🎓</div>
+        <h3>Student</h3>
+        <p>Pursuing my degree at SR University, Warangal. Passionate about technology and innovation.</p>
+      </div>
+      <div class="about-card">
+        <div class="card-icon">💻</div>
+        <h3>Developer</h3>
+        <p>Learning web development with HTML, CSS and JavaScript. Building projects from scratch every day.</p>
+      </div>
+      <div class="about-card">
+        <div class="card-icon">🚀</div>
+        <h3>Intern</h3>
+        <p>Part of the ApexPlanet Software 45-day internship program. Working through 5 progressive tasks.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINKS SECTION -->
+  <section class="links-section" id="links">
+    <div class="section-label">Useful Links</div>
+    <h2 class="section-title">Explore the Web</h2>
+    <div class="links-grid">
+      <a href="https://developer.mozilla.org" target="_blank" class="link-card">
+        <span class="link-icon">📖</span>
+        <div>
+          <strong>MDN Web Docs</strong>
+          <p>The best reference for HTML, CSS &amp; JavaScript</p>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+      <a href="https://openweathermap.org" target="_blank" class="link-card">
+        <span class="link-icon">🌤</span>
+        <div>
+          <strong>OpenWeatherMap</strong>
+          <p>Check real-time weather from anywhere</p>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+      <a href="https://github.com" target="_blank" class="link-card">
+        <span class="link-icon">🐙</span>
+        <div>
+          <strong>GitHub</strong>
+          <p>Where I will host my internship projects</p>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+      <a href="https://www.linkedin.com" target="_blank" class="link-card">
+        <span class="link-icon">💼</span>
+        <div>
+          <strong>LinkedIn</strong>
+          <p>Connect with me professionally</p>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="section-label" style="color:#a78bfa;">Get in Touch</div>
+      <h2 class="section-title" style="color:#fff;">Let's Connect</h2>
+      <p style="color:#cbd5e1; margin-bottom: 2rem;">I'm currently open to internship opportunities and collaborations. Drop a hello!</p>
+      <button class="btn-primary" onclick="showGreeting()">Send a Greeting!</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Built with HTML, CSS &amp; JavaScript &nbsp;·&nbsp; ApexPlanet Internship Task 1 &nbsp;·&nbsp; <strong>Varshitha</strong></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
