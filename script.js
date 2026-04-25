@@ -1,5 +1,3 @@
-// script.js — JavaScript for Task 1
-
 // Button 1: Hero greeting
 function showAlert() {
   alert("👋 Hello! Welcome to my first webpage!");
